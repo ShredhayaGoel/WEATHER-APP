@@ -13,7 +13,7 @@ It displays real-time weather details such as **temperature, humidity, and wind 
 
 ### 🌧️ Another Example
 
-![Weather App Preview 2](./preview1.png)
+![Weather App Preview 2](./PREVIEW1.png)
 
 ---
 
