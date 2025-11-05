@@ -17,22 +17,24 @@ It displays real-time weather details such as **temperature, humidity, and wind 
 
 ---
 
-## 🚀 Features
+## ✨ Features
 
-✅ Real-time weather data using [OpenWeather API](https://openweathermap.org/api)  
-✅ Displays temperature, humidity, and wind speed  
-✅ Dynamic weather icons (auto-updates with conditions)  
-✅ Responsive UI with smooth gradient background  
-✅ Clean and modern design
+- 🌍 Real-time weather data using [OpenWeather API](https://openweathermap.org/api)
+- 🌡️ Displays temperature, humidity, and wind speed
+- 🌈 Dynamic weather icons that update with live conditions
+- 📱 Responsive and modern UI
+- 🎨 Smooth gradient background and clean design
 
 ---
 
-## ⚙️ Tech Stack
+## 🧠 Tech Stack
 
-- **React.js**
-- **JavaScript (ES6+)**
-- **CSS3**
-- **OpenWeather API**
+| 🧩 Technology            | ⚙️ Purpose                 |
+| ------------------------ | -------------------------- |
+| ⚛️ **React.js**          | Frontend framework         |
+| 💡 **JavaScript (ES6+)** | Logic & API handling       |
+| 🎨 **CSS3**              | Styling and layout         |
+| 🌤️ **OpenWeather API**   | Fetching live weather data |
 
 ---
 
